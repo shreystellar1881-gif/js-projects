@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href="me.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div id = "calc">
+        <input type = "text " id = "text">
+        <div class ="buttonbox"> 
+            <button class = "button"  onclick="display = '';
+              document.querySelector('#text').value = display "> c </button>
+
+            <button class = "button" onclick="display += 1;
+              document.querySelector('#text').value = display " > 1</button>
+
+            <button class = "button"  onclick="display += 2;
+              document.querySelector('#text').value = display "> 2</button>
+            
+            <button class = "button" onclick="display += '+';
+              document.querySelector('#text').value = display "> +</button>
+            <button class = "button"  onclick="display += 3;
+              document.querySelector('#text').value = display "> 3</button>
+
+            <button class = "button"  onclick="display += 4;
+              document.querySelector('#text').value = display "> 4</button>
+
+            <button class = "button"  onclick="display += '-';
+              document.querySelector('#text').value = display "> -</button>
+
+            <button class = "button"  onclick="display += 5;
+              document.querySelector('#text').value = display "> 5</button>
+
+            <button class = "button"  onclick="display += 6;
+              document.querySelector('#text').value = display "> 6</button>
+
+            <button class = "button"  onclick="display += '*';
+              document.querySelector('#text').value = display "> * </button>
+
+            <button class = "button"  onclick="display += 7;
+              document.querySelector('#text').value = display "> 7</button>
+
+            <button class = "button"  onclick="display += 8;
+              document.querySelector('#text').value = display "> 8</button>
+
+            <button class = "button"  onclick="display += '/';
+              document.querySelector('#text').value = display "> /</button>
+
+            <button class = "button" onclick=" let result = eval(display);
+            display = result;
+            document.querySelector('#text').value = display " > =</button>
+
+            <button class = "button"  onclick="display += 9;
+              document.querySelector('#text').value = display "> 9</button>
+
+            <button class = "button" onclick="display += 0;
+              document.querySelector('#text').value = display "> 0</button>
+
+            <button class = "button"> .</button>
+        </div>
+        
+
+    </div>
+
+  
+
+    
+<script src = "me.js"> 
+    
+</script>
+
+    
+</body>
+</html>
